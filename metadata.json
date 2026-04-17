@@ -1,0 +1,8 @@
+{
+  "name": "Attendix",
+  "description": "Biometric attendance system",
+  "requestFramePermissions": [
+    "publickey-credentials-get",
+    "publickey-credentials-create"
+  ]
+}
